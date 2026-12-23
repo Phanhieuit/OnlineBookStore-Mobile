@@ -1,0 +1,40 @@
+# Secrets and local configuration
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+**/*.pem
+**/*.key
+**/*.p8
+**/*.p12
+**/*.jks
+**/*.keystore
+**/*.mobileprovision
+
+# Dependencies and generated output
+**/node_modules/
+**/vendor/
+**/.expo/
+**/dist*/
+**/web-build/
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/*.tsbuildinfo
+**/*.log
+.artifacts/
+
+# Local databases and uploaded user data
+**/*.sqlite*
+**/*.sql
+/ungdungbansach/public/storage
+/ungdungbansach/public/storage.empty-before-images/
+/ungdungbansach/storage/**
+!/ungdungbansach/storage/**/
+!/ungdungbansach/storage/**/.gitignore
+
+# Editors and OS files
+**/.vscode/
+**/.idea/
+**/.fleet/
+**/.DS_Store
+**/Thumbs.db

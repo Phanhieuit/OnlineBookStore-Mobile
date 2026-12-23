@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "BookStore",
+    "slug": "bookstore",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/bookstore-logo.jpg",
+    "scheme": "bookstore",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/bookstore-logo.jpg"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F6F2",
+        "foregroundImage": "./assets/images/bookstore-logo.jpg"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/bookstore-logo.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F8F6F2",
+          "image": "./assets/images/bookstore-logo.jpg",
+          "imageWidth": 110
+        }
+      ],
+      "expo-secure-store",
+      ["expo-image-picker", { "photosPermission": "Cho phép BookStore chọn ảnh đại diện từ thư viện của bạn.", "microphonePermission": false }],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
